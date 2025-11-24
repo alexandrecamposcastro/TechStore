@@ -1,0 +1,21 @@
+{
+  "name": "techstore-grunt",
+  "version": "1.0.0",
+  "description": "Loja de tecnologia com automação Grunt",
+  "main": "index.js",
+  "scripts": {
+    "dev": "grunt dev",
+    "build": "grunt build",
+    "clean": "grunt clean-all"
+  },
+  "keywords": ["grunt", "less", "ecommerce", "technology"],
+  "author": "Seu Nome",
+  "license": "MIT",
+  "devDependencies": {
+    "grunt": "^1.5.3",
+    "grunt-contrib-less": "^3.0.0",
+    "grunt-contrib-uglify": "^5.2.2",
+    "grunt-contrib-watch": "^1.1.0",
+    "grunt-contrib-clean": "^2.0.1"
+  }
+}

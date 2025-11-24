@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - Tecnologia de Ponta</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="#" class="logo">Tech<span>Store</span></a>
+            <nav class="nav">
+                <a href="#hero" class="nav-link">Início</a>
+                <a href="#products" class="nav-link">Produtos</a>
+                <a href="#features" class="nav-link">Vantagens</a>
+                <a href="#cart" class="nav-link">
+                    Carrinho <span id="cart-count" class="cart-count">0</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="container">
+            <h1>Tecnologia que Inspira</h1>
+            <p class="subtitle">Descubra os melhores produtos tech com preços imbatíveis e entrega rápida</p>
+            <div class="cta-buttons">
+                <a href="#products" class="btn btn-primary">Ver Produtos</a>
+                <a href="#features" class="btn btn-secondary">Saiba Mais</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nossos Produtos</h2>
+                <p>Tecnologia de ponta para transformar seu dia a dia</p>
+            </div>
+            <div class="products-grid" id="products-grid"></div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>Por que Escolher a TechStore?</h2>
+                <p>Excelência em cada detalhe</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature">
+                    <div class="feature-icon">🚚</div>
+                    <h3 class="feature-title">Entrega Rápida</h3>
+                    <p class="feature-description">Receba em até 24h na região metropolitana</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🔒</div>
+                    <h3 class="feature-title">Compra Segura</h3>
+                    <p class="feature-description">Seus dados protegidos com criptografia SSL</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">💎</div>
+                    <h3 class="feature-title">Qualidade Garantida</h3>
+                    <p class="feature-description">Produtos originais com garantia do fabricante</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">📞</div>
+                    <h3 class="feature-title">Suporte 24/7</h3>
+                    <p class="feature-description">Nossa equipe sempre disponível para ajudar</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="background: #1f2937; color: white; padding: 3rem 0; text-align: center;">
+        <div class="container">
+            <p>&copy; 2025 TechStore. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/scripts.min.js"></script>
+</body>
+</html>
